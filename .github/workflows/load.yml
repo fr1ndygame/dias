@@ -1,13 +1,8 @@
-name: load3
+name: load4
 on: workflow_dispatch
 jobs:
-  attack1:
+  attack:
     runs-on: ubuntu-latest
     steps:
-      - run: sudo apt-get update && sudo apt-get install -y hey
-      - run: hey -n 100000 -c 200 https://www.archa.site/
-  attack2:
-    runs-on: ubuntu-latest
-    steps:
-      - run: sudo apt-get update && sudo apt-get install -y hey
-      - run: hey -n 100000 -c 200 -m POST -d "{}" https://www.archa.site/api/me
+      - run: sudo apt-get update && sudo apt-get install -y curl
+      - run: for i in {1..10000}; do curl -s -o /dev/null https://www.archa.site/ & done; wait
