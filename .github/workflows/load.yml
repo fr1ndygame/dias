@@ -1,0 +1,10 @@
+name: load
+on: workflow_dispatch
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install hey
+        run: sudo apt-get update && sudo apt-get install -y hey
+      - name: Attack
+        run: hey -n 200000 -c 200 https://www.archa.site/api/top
